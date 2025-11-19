@@ -1,0 +1,19 @@
+openapi: 3.0.0
+info:
+  title: KrishiOps API
+  version: 0.1.0
+paths:
+  /submissions:
+    post:
+      summary: Create a submission
+      requestBody:
+        required: true
+      responses:
+        '200':
+          description: OK
+  /verify:
+    post:
+      summary: Verify a submission
+      responses:
+        '200':
+          description: OK
